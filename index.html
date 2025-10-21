@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | [Challenge Name Here]</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background-color: hsl(240, 78%, 98%);
+      }
+      .top {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      .button {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        width: 50px;
+        height: 30px;
+        background-color: hsl(237, 73%, 79%);
+        border-radius: 20px;
+        gap: 5px;
+      }
+      .circle {
+        display: flex;
+        position: absolute;
+        background-color: rgb(255, 255, 255);
+        border-radius: 50%;
+        left: 815px;
+        width: 25px;
+        height: 25px;
+      }
+      .box1 {
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        width: 350px;
+        height: 400px;
+        text-align: center;
+        border-radius: 8px;
+      }
+      .btn1 {
+        margin: 20px;
+        height: 40px;
+        background-color: hsl(237, 73%, 79%);
+        border: none;
+        border-radius: 15px;
+      }
+      .main h1 {
+        font-size: 50px;
+        margin: 0;
+        margin-bottom: solid gray 1px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      }
+     .main p {
+      border-top: 2px solid grey;
+      margin: 20px;
+     }
+     .box2 {
+        display: flex;
+        flex-direction: column;
+        background-color: hsl(237, 73%, 79%);
+        width: 350px;
+        height: 450px;
+        text-align: center;
+        border-radius: 8px;
+        margin: 20px;
+        color: #ffffff;
+      }
+     .box3 {
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        width: 350px;
+        height: 400px;
+        text-align: center;
+        border-radius: 8px;}
+        .main {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        .btn2 {
+        margin: 20px;
+        height: 40px;
+        background-color: hsl(0, 0%, 100%);
+        border: none;
+        border-radius: 15px;}
+        .btn3 {
+        margin: 20px;
+        height: 40px;
+        background-color: hsl(237, 73%, 79%);
+        border: none;
+        border-radius: 15px;}
+        .main .box2  p {
+       margin: 30px;
+       color: #ffffff;
+        }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <h1>Our Pricing</h1>
+
+      <div class="button">
+        <p>Annually</p>
+        <div class="btn">
+          <div class="circle"></div>
+        </div>
+        <p>Monthly</p>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="box1">
+        <h3>Basic</h3>
+        <h1>&dollar;19.99</h1>
+        <p>500 GB Storage 2</p>
+        <p>Users Allowed</p>
+        <p>Send up to 3 GB</p>
+        <button class="btn1">Learn More</button>
+      </div>
+
+      <div class="box2">
+        <h3>Professional</h3>
+        <h1>&dollar;24.99</h1>
+        <p>1 TB Storage</p>
+        <p>5 Users Allowed</p>
+        <p>Send up to 10 GB</p>
+        <button class="btn2">Learn More</button>
+      </div>
+
+      <div class="box3">
+        <h3>Master</h3>
+        <h1>&dollar;39.99</h1>
+        <p>2 TB Storage</p>
+        <p>10 Users Allowed</p>
+        <p>Send up to 20 GB</p>
+        <button class="btn3">Learn More</button>
+      </div>
+    </div>
+  </body>
+</html>
